@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20230324/MODEL/" xmlns:feel="https://www.omg.org/spec/DMN/20230324/FEEL/"
+  id="greeting" name="Greeting" namespace="https://rulesninja.com/rules/test/greeting">
+  <inputData id="in-name" name="Name"><variable id="v-name" name="Name" typeRef="string"/></inputData>
+  <decision id="d-greeting" name="Greeting">
+    <variable id="v-greeting" name="Greeting" typeRef="string"/>
+    <informationRequirement id="r1"><requiredInput href="#in-name"/></informationRequirement>
+    <literalExpression id="le1"><text>"Hello " + Name</text></literalExpression>
+  </decision>
+</definitions>

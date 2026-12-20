@@ -1,0 +1,6 @@
+package adaptors.rules;
+
+import com.rulesninja.rules.engine.adaptors.AdaptorsTest.Account;
+
+rule "Overdrawn" when $a: Account( balance < 0 ) then $a.setStatus("OVERDRAWN"); end
+rule "InCredit"  when $a: Account( balance >= 0 ) then $a.setStatus("OK"); end

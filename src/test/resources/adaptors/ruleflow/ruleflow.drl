@@ -1,0 +1,6 @@
+package adaptors.ruleflow;
+
+import com.rulesninja.rules.engine.adaptors.AdaptorsTest.Account;
+
+rule "Step One" ruleflow-group "one" when $a: Account() then $a.setStatus($a.getStatus() + "1"); end
+rule "Step Two" ruleflow-group "two" when $a: Account() then $a.setStatus($a.getStatus() + "2"); end

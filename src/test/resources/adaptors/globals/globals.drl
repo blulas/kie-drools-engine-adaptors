@@ -1,0 +1,7 @@
+package adaptors.globals;
+
+import com.rulesninja.rules.engine.adaptors.AdaptorsTest.Account;
+
+global java.util.List audit;
+
+rule "Audit Account" when $a: Account() then audit.add("seen " + $a.getBalance()); end

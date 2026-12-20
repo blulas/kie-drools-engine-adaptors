@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kmodule xmlns="http://www.drools.org/xsd/kmodule">
+    <kbase name="adaptor-rules" packages="adaptors.rules">
+        <ksession name="adaptor-rules-stateless" type="stateless" default="true"/>
+        <ksession name="adaptor-rules-stateful" type="stateful"/>
+    </kbase>
+    <kbase name="adaptor-ruleflow" packages="adaptors.ruleflow">
+        <ksession name="adaptor-ruleflow-session" type="stateful"/>
+    </kbase>
+    <kbase name="adaptor-globals" packages="adaptors.globals">
+        <ksession name="adaptor-globals-stateless" type="stateless" default="true"/>
+    </kbase>
+    <kbase name="adaptor-dmn" packages="adaptors.dmn"/>
+</kmodule>

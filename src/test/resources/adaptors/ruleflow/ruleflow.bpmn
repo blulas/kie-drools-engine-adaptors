@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions id="Definition" targetNamespace="http://rulesninja.com/rules/test"
+ typeLanguage="http://www.java.com/javaTypes" expressionLanguage="http://www.mvel.org/2.0"
+ xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:g="http://www.jboss.org/drools/flow/gpd" xmlns:tns="http://www.jboss.org/drools">
+  <process processType="Private" isExecutable="true" id="adaptors.ruleflow.steps" name="Steps" tns:packageName="adaptors.ruleflow">
+    <startEvent id="_start" name="Start"/>
+    <businessRuleTask id="_one" name="One" g:ruleFlowGroup="one"/>
+    <businessRuleTask id="_two" name="Two" g:ruleFlowGroup="two"/>
+    <endEvent id="_end" name="End"/>
+    <sequenceFlow id="_f1" sourceRef="_start" targetRef="_one"/>
+    <sequenceFlow id="_f2" sourceRef="_one" targetRef="_two"/>
+    <sequenceFlow id="_f3" sourceRef="_two" targetRef="_end"/>
+  </process>
+</definitions>
