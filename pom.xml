@@ -5,7 +5,7 @@
 
     <groupId>com.rulesninja.rules</groupId>
     <artifactId>rules-engine-adaptors</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
     <packaging>jar</packaging>
     <name>rules-engine-adaptors</name>
     <description>Rules Ninja: embedded engine adaptors for Apache KIE Drools (DRL, DMN and stateless BPMN)</description>

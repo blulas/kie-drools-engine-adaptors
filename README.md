@@ -1,4 +1,4 @@
-# <img src="docs/images/rules-ninja.svg" alt="Rules Ninja" height="56" align="absmiddle">&nbsp;Rules Ninja Engine Adaptors
+# <img src="docs/images/rules-ninja.svg" alt="Rules Ninja" height="56" align="absmiddle">&nbsp;Rules Ninja Drools Rule Engine Adaptors
 
 <p align="center">
   <a href="https://kie.apache.org/"><img src="docs/images/kie.png" alt="KIE" height="44"></a>&nbsp;&nbsp;
@@ -15,7 +15,7 @@
 | **Type** | Library (jar) |
 | **Runtime** | Embedded (plain Java 21), no container needed |
 | **Apache KIE** | 10.2.0 (Drools, DMN, Kogito process engine) |
-| **Version** | <!-- version -->0.1.0<!-- /version --> |
+| **Version** | <!-- version -->0.1.1<!-- /version --> |
 | **Coordinates** | `com.rulesninja.rules:rules-engine-adaptors` |
 | **Base package** | `com.rulesninja.rules.engine.adaptors` |
 
